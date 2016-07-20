@@ -62,7 +62,15 @@ Os riscos durante a execução dos testes podem ser consultados [clicando neste 
 
 |ID. Teste |Item para teste | Descrição do Teste | Data do Teste | Responsabilidade| 
 |----------|---------------|---------------------|-------------|--------------------|
-|-|-|-|-|-|
+|TF01 | CSU01-publicar-vagas | Validação da funcionalidade de publicação de vagas por parte de um empresa e a consulta de vagas por parte de um usuário| A Definir. | Equipe de Teste |
+|TF02 | CSU02-realizar-inscricao | Validação da funcionalidade de declaração de interesse em um processo seletivo oferecido no sistema. | A definir | Equipe de Teste | 
+|TF03 | CSU03-agendar-entrevista | Validar a funcionalidade de agendamento e a atualização do status da inscrição do candidato em um processo seletivo | A definir | Equipe de Teste |
+|TF04 | CSU04-entrevistar-candidato | Validação da funcionalidade para marcar a entrevista entre o Analista do RH e o candidato a ser entrevistado | A definir | Equipe de Teste |
+|TF05 | CSU05-avaliar-candidatos | Validar a funcionalidade de avaliação dos critérios de seleção de uma vaga de um processo | A definir | Equipe de Teste|
+|TF06 | CSU06-reportar-resultado | Validação da funcionalidade reportar os resultados da entrevista para os interessados| A definir | Equipe de Teste|
+|TF07 | CSU07-logar-no-sistema | Validação da funcionalidade de autenticação (Logon) no sistema | A definir | Equipe de Teste|
+|TF08| CSU08-manter-usuarios | Validação da funcionalidade de persistência dos dados de um usuário do sistema| A definir | Equipe de Teste |
+TF09 | CSU09-enviar-email | Validação da funcionalidade de envio de e-mail para os interessados no resultado de um processo seletivo | A definir | Equipe de Teste| 
 
 #### 2.3 Abordagem dos testes
 
@@ -79,7 +87,16 @@ Para as funcionalidades testadas deverá ser elaborado o relatório de resultado
 
 | ID. Teste | Sucesso | Falha |
 |---| ----------|------|
-|-|-|-| 
+|TF01 | Publicação da vaga efetuada, finalização do fluxo principal | Qualquer desvio para os fluxos alternativos ou de exceção | 
+|TF02 | Inscrição realizada no processo, finalização do fluxo principal | Desvio para os fluxos 8 ou 9 |
+|TF03 | Agendamento realizado e e-mail enviado, finalização do fluxo principal | Não estar logado no sistema; Não possuir processos seletivos em andamento; Não existir vagas para inscrição|
+|TF04 | Atualização da situação da entrevista atualizada para "EFETUADA", finalização do fluxo principal | Não existirem entrevistas para realizar; Falta de dados para atualização da situação | 
+|TF05 | Atualização da situação para "APROVADA_CONVOCADA" ou "APROVADA" | Não atualização da situação por não atender a RN08 |
+|TF06 | Emissão da lista de aprovados, finalização do fluxo principal | Não geração do documento (PDF); Erro ao enviar e-mail de sobre o resultado; Sem candidatos com a situação "APROVADA_CONVOCADA"|
+| TF07 | Autenticação realizada, finalização do fluxo principal | Não possuir cadastro no sistema; Erro nos dados informados |
+| TF08 | Mensagem de Dados salvos com sucesso, finalização do fluxo principal| Quantidade de dados incorretos; informações incorretas; falha na persistência | 
+|TF09| E-mail enviado com sucesso, finalização do fluxo principal | Erro ao enviar e-mail; endereço de e-mail inválido | 
+
 #### 2.6 Entradas do teste, critério de saída
 
 | ID. Teste | Entrada | Saída|

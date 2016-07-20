@@ -213,6 +213,7 @@ O recomeço da execução dos testes deverá ser realizada após a adequação d
 
 Para os testes unitários deverá ser utilizado o ambiente para testes automatizados. O responsável pelos testes deverá acompanhar o processo de execução dos testes e ao final da execução emitir o relatório de resultado dos testes.
 É necessário treinamento nas ferramentas escolhidas pela organização para que a execução dos testes e a emissão do relatório sejam realizados. 
+
 ### 4. Testes de Integração
 #### 4.1 Questões de Teste de Risco
 
@@ -265,14 +266,42 @@ A execução dos testes deve ser realizada pelo responsável pelos testes e que 
 
 ### 5. Testes de compatibilidade 
 ####  5.1 Questões de Teste de Risco
+
+Os riscos durante a execução dos testes podem ser consultados [clicando neste link]().
+
 ####  5.2 Itens que serão testados e não testados
 ####  5.3 Abordagem dos testes
+
+Os testes de compatibilidade devem ser realizados em diferentes navegadores Web, por ser um sistema Web, a compatibilidade entre diversos navegadores deve ser assegurada para que o acesso ao sistema seja realizado por qualquer usuário.
+
 ####  5.4 Reguladora de Testes
+
+Os testes de compatibilidade devem ser realizados utilizando ferramentas que simulem a execução do sistema em diversos navegadores diferentes, para que se assegure a compatibilidade em diversos sistemas e navegadores Web.
+
 ####  5.5 Teste com sucesso, critério de falha
+
+| ID. Teste | Sucesso | Falha |
+|---| ----------|------|
+|-|-|-| 
+
 ####  5.6 Entradas do teste, critério de saída
+
+| ID. Teste | Entrada | Saída|
+|-----------|-----------|------|
+|-|-|-|
+
 ####  5.7 Entregáveis dos testes 
+
+Para os testes de compatibilidade deverá ser emitido um relatório sobre os navegadores que possuem maior compatibilidade com o sistema, a fim de informar o usuário em qual navegador todas as funcionalidades do sistema estão disponíveis. 
+
 ####  5.8 Suspensão dos testes, critérios de recomeço 
+
+Os testes de compatibilidade serão suspensos caso nenhum navegador Web disponível tenha suporte a execução da funcionalidade requerida, deste modo, deverão ser realizados adaptações para que os testes sejam realizados.
+
 ####  5.9 Ambiente de Testes, recursos humanos, treinamentos necessários
+
+Para o teste de compatibilidade, o ambiente de teste deve possuir suporte para navegadores Web populares e que são utilizadas pela maior parte dos usuários. 
+
 ###  6. Testes de Conformidade
 ####  6.1 Questões de Teste de Risco
 ####  6.2 Itens que serão testados e não testados

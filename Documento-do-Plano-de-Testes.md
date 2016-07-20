@@ -92,7 +92,7 @@
    - 10.7 Entregáveis dos testes 
    - 10.8 Suspensão dos testes, critérios de recomeço 
    - 10.9 Ambiente de Testes, recursos humanos, treinamentos necessários
-- 11. Testes de Sistema
+- 11. Testes de Aceitação do Usuário
    - 11.1 Questões de Teste de Risco
    - 11.2 Itens que serão testados e não testados
    - 11.3 Abordagem dos testes
@@ -102,19 +102,9 @@
    - 11.7 Entregáveis dos testes 
    - 11.8 Suspensão dos testes, critérios de recomeço 
    - 11.9 Ambiente de Testes, recursos humanos, treinamentos necessários
-- 12. Testes de Aceitação do Usuário
-   - 12.1 Questões de Teste de Risco
-   - 12.2 Itens que serão testados e não testados
-   - 12.3 Abordagem dos testes
-   - 12.4 Reguladora de Testes
-   - 12.5 Teste com sucesso, critério de falha
-   - 12.6 Entradas do teste, critério de saída
-   - 12.7 Entregáveis dos testes 
-   - 12.8 Suspensão dos testes, critérios de recomeço 
-   - 12.9 Ambiente de Testes, recursos humanos, treinamentos necessários
-- 13 Aprovação do Plano de Teste
-- 14 Referências
-- 15 Termos e Abreviações
+- 12 Aprovação do Plano de Teste
+- 13 Referências
+- 14 Termos e Abreviações
 
 --- 
 
@@ -130,9 +120,9 @@ Neste documento estará presente informações sobre o custo para a realização
 Os riscos durante a execução dos testes podem ser consultados [clicando neste link]().
 #### 2.2 Itens que serão testados e não testados
 
-|Item para teste | Descrição do Teste | Data do Teste | Responsabilidade| 
-|---------------|---------------------|-------------|--------------------|
-|-|-|-|-|
+|ID. Teste |Item para teste | Descrição do Teste | Data do Teste | Responsabilidade| 
+|----------|---------------|---------------------|-------------|--------------------|
+|-|-|-|-|-|
 
 #### 2.3 Abordagem dos testes
 
@@ -147,9 +137,14 @@ Os testes funcionais do sistema devem ser executados de modo automatizado sempre
 Os critérios de falha ou sucesso devem ser definidos na descrição dos testes e devem estar de acordo com o documento de requisitos. 
 Para as funcionalidades testadas deverá ser elaborado o relatório de resultados dos testes, com os indicativos da execução como testes com sucesso, com falhas, cobertura de código e a documentação do código. O relatório deve estar de acordo com a especificação do item 2.7 deste documento.
 
+| ID. Teste | Sucesso | Falha |
+|---| ----------|------|
+|-|-|-| 
 #### 2.6 Entradas do teste, critério de saída
 
-
+| ID. Teste | Entrada | Saída|
+|-----------|-----------|------|
+|-|-|-|
 
 #### 2.7 Entregáveis dos testes 
 
@@ -176,9 +171,9 @@ Os riscos durante a execução dos testes podem ser consultados [clicando neste 
 
 #### 3.2 Itens que serão testados e não testados
 
-|Item para teste | Descrição do Teste | Data do Teste | Responsabilidade| 
-|---------------|---------------------|-------------|--------------------|
-|-|-|-|-|
+|ID. Teste|Item para teste | Descrição do Teste | Data do Teste | Responsabilidade| 
+|---------|---------------|---------------------|-------------|--------------------|
+|-|-|-|-|-|
 
 #### 3.3 Abordagem dos testes
 
@@ -191,9 +186,16 @@ Os testes unitários deverão ser executados de modo automatizado.
 
 #### 3.5 Teste com sucesso, critério de falha
 
+| ID. Teste | Sucesso | Falha |
+|---| ----------|------|
+|-|-|-| 
 
 
 #### 3.6 Entradas do teste, critério de saída
+
+| ID. Teste | Entrada | Saída|
+|-----------|-----------|------|
+|-|-|-|
 
 #### 3.7 Entregáveis dos testes 
 
@@ -214,21 +216,53 @@ Para os testes unitários deverá ser utilizado o ambiente para testes automatiz
 ### 4. Testes de Integração
 #### 4.1 Questões de Teste de Risco
 
+Os riscos durante a execução dos testes podem ser consultados [clicando neste link]().
+
 #### 4.2 Itens que serão testados e não testados
+
+|ID. Teste|Item para teste | Descrição do Teste | Data do Teste | Responsabilidade| 
+|---------|---------------|---------------------|-------------|--------------------|
+|-|-|-|-|-|
 
 #### 4.3 Abordagem dos testes
 
+O teste de integração visa testar componentes/unidades do software quando há a interação entre elas. Para a realização do teste de integração devem ser especificados as unidades do software que serão testadas, para que se possa verificar se quando integradas, os resultados dos testes possuem os valores esperados.
+
 #### 4.4 Reguladora de Testes
+
+O teste de integração deve ser realizado após a execução dos testes unitários e funcionais do sistema, pois a finalidade do teste de integração é a verificação da execução das funcionalidades em conjunto.
 
 #### 4.5 Teste com sucesso, critério de falha
 
+| ID. Teste | Sucesso | Falha |
+|---| ----------|------|
+|-|-|-| 
+
 #### 4.6 Entradas do teste, critério de saída
+
+| ID. Teste | Entrada | Saída|
+|-----------|-----------|------|
+|-|-|-|
 
 #### 4.7 Entregáveis dos testes 
 
+Deverá ser entregue o relatório de resultado da execução dos testes, contendo informações sobre: 
+- Cobertura do Código
+- Quantidade de testes com falha
+- Quantidade de testes com sucesso 
+
 #### 4.8 Suspensão dos testes, critérios de recomeço 
 
+O teste de integração será suspenso caso os critérios de sucesso sejam alterados ou se as unidades/módulos/componentes a serem integrados não estão prontos.
+Os critérios de recomeço da execução dos testes são: 
+- Adequação dos critérios de falha/sucesso dos testes
+- Finalização da implementação das unidades que serão testadas
+
 #### 4.9 Ambiente de Testes, recursos humanos, treinamentos necessários
+
+Para a execução do teste de integração deverá ser utilizada uma ferramenta adequada. 
+A execução dos testes deve ser realizada pelo responsável pelos testes e que possua treinamento adequado para a execução dos testes. 
+
 ### 5. Testes de compatibilidade 
 ####  5.1 Questões de Teste de Risco
 ####  5.2 Itens que serão testados e não testados
@@ -289,7 +323,7 @@ Para os testes unitários deverá ser utilizado o ambiente para testes automatiz
 ####  10.7 Entregáveis dos testes 
 ####  10.8 Suspensão dos testes, critérios de recomeço 
 ####  10.9 Ambiente de Testes, recursos humanos, treinamentos necessários
-###  11. Testes de Sistema
+###  11. Testes de Aceitação do Usuário
 ####  11.1 Questões de Teste de Risco
 ####  11.2 Itens que serão testados e não testados
 ####  11.3 Abordagem dos testes
@@ -299,16 +333,6 @@ Para os testes unitários deverá ser utilizado o ambiente para testes automatiz
 ####  11.7 Entregáveis dos testes 
 ####  11.8 Suspensão dos testes, critérios de recomeço 
 ####  11.9 Ambiente de Testes, recursos humanos, treinamentos necessários
-###  12. Testes de Aceitação do Usuário
-####  12.1 Questões de Teste de Risco
-####  12.2 Itens que serão testados e não testados
-####  12.3 Abordagem dos testes
-####  12.4 Reguladora de Testes
-####  12.5 Teste com sucesso, critério de falha
-####  12.6 Entradas do teste, critério de saída
-####  12.7 Entregáveis dos testes 
-####  12.8 Suspensão dos testes, critérios de recomeço 
-####  12.9 Ambiente de Testes, recursos humanos, treinamentos necessários
-### 13 Aprovação do Plano de Teste
-### 14 Referências
-### 15 Termos e Abreviações
+### 12 Aprovação do Plano de Teste
+### 13 Referências
+### 14 Termos e Abreviações

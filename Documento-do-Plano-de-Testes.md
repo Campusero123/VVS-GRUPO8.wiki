@@ -127,43 +127,90 @@ Neste documento estará presente informações sobre o custo para a realização
 
 ### 2. Testes Funcionais 
 #### 2.1 Questões de Teste de Risco
-
+Os riscos durante a execução dos testes podem ser consultados [clicando neste link]().
 #### 2.2 Itens que serão testados e não testados
+
+|Item para teste | Descrição do Teste | Data do Teste | Responsabilidade| 
+|---------------|---------------------|-------------|--------------------|
+|-|-|-|-|
 
 #### 2.3 Abordagem dos testes
 
+Os testes deverão ser executados utilizando ferramentas para automatização dos testes. Os casos de teste deverão ser escritos previamente para que a execução dos testes se torne mais rápida e eficiente. 
+
 #### 2.4 Reguladora de Testes
+
+Os testes funcionais do sistema devem ser executados de modo automatizado sempre que ocorrer novas modificações no software. 
 
 #### 2.5 Teste com sucesso, critério de falha
 
+Os critérios de falha ou sucesso devem ser definidos na descrição dos testes e devem estar de acordo com o documento de requisitos. 
+Para as funcionalidades testadas deverá ser elaborado o relatório de resultados dos testes, com os indicativos da execução como testes com sucesso, com falhas, cobertura de código e a documentação do código. O relatório deve estar de acordo com a especificação do item 2.7 deste documento.
+
 #### 2.6 Entradas do teste, critério de saída
+
+
 
 #### 2.7 Entregáveis dos testes 
 
+Após a realização dos testes deverá ser elaborado um relatório através de uma ferramenta para controle e gerencia da execução de testes. O relatório deve conter os resultados sobre os testes com falhas, testes com sucesso, cobertura do código e a porcentagem de documentação do código testado. 
+
 #### 2.8 Suspensão dos testes, critérios de recomeço 
+
+Pode haver a suspensão na execução dos testes quando:
+- Casos de testes não realizam a cobertura prevista no planejamento.
+- Requisitos de sucesso dos testes foram modificados.
+Os critérios para o recomeço da execução dos testes são: 
+- Melhorar os casos de teste para cobrir mais linhas de código 
+- Adequar os casos de teste para atender as modificações nos requisitos
 
 #### 2.9 Ambiente de Testes, recursos humanos, treinamentos necessários
 
+Para a execução dos teste é necessário possuir um ambiente de testes que será utilizado para a execução, elaboração de relatórios e finalização dos testes. Este ambiente deverá possuir as ferramentas necessárias para a execução dos testes e a emissão do relatório de resultados dos testes. As ferramentas à ser utilizadas devem ser definidas pela organização.
+
 ### 3. Testes Unitários
 
-#### 3.1 Questões de Teste de Risco
+#### 3.1 Questões de Risco
+
+Os riscos durante a execução dos testes podem ser consultados [clicando neste link]().
 
 #### 3.2 Itens que serão testados e não testados
 
+|Item para teste | Descrição do Teste | Data do Teste | Responsabilidade| 
+|---------------|---------------------|-------------|--------------------|
+|-|-|-|-|
+
 #### 3.3 Abordagem dos testes
+
+Para a execução dos testes unitários deverá ser utilizada uma ferramenta adequada escolhida pela organização. A execução dos testes unitários devem ser automatizados para melhor eficiência da execução e emissão do relatório de resultados. 
 
 #### 3.4 Reguladora de Testes
 
+Os testes unitários deverão ser executados de modo automatizado. 
+
+
 #### 3.5 Teste com sucesso, critério de falha
+
+
 
 #### 3.6 Entradas do teste, critério de saída
 
 #### 3.7 Entregáveis dos testes 
 
+Deverá ser entregue o relatório de resultado da execução dos testes, contendo informações sobre: 
+- Cobertura do Código
+- Quantidade de testes com falha
+- Quantidade de testes com sucesso 
+
 #### 3.8 Suspensão dos testes, critérios de recomeço 
+
+Os testes unitários serão suspensos ou reescritos caso haja mudança nos critérios de sucesso/falha da execução dos testes. 
+O recomeço da execução dos testes deverá ser realizada após a adequação dos critérios de sucesso/falha dos testes.
 
 #### 3.9 Ambiente de Testes, recursos humanos, treinamentos necessários
 
+Para os testes unitários deverá ser utilizado o ambiente para testes automatizados. O responsável pelos testes deverá acompanhar o processo de execução dos testes e ao final da execução emitir o relatório de resultado dos testes.
+É necessário treinamento nas ferramentas escolhidas pela organização para que a execução dos testes e a emissão do relatório sejam realizados. 
 ### 4. Testes de Integração
 #### 4.1 Questões de Teste de Risco
 

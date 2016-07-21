@@ -147,7 +147,15 @@ Os riscos durante a execução dos testes podem ser consultados [clicando neste 
 #### 3.2 Itens que serão testados e não testados
 
 |ID. Teste|Item para teste | Descrição do Teste | Data do Teste | Responsabilidade| 
-|---------|---------------|---------------------|-------------|--------------------|
+|TU01 | CPF | Método para validação de CPF | A definir | Equipe de teste |
+|TU02 | CNH | Método para validação de CNH | A definir | Equipe de teste |
+|TU03 | Passaporte | Método para validação de passaporte | A definir | Equipe de teste |
+|TU04 | Nome | Método para validação de nome | A definir | Equipe de teste |
+|TU05 | Nacionalidade | Método para receber a nacionalidade e definir tipo de documento nacional(CPF/Passaporte) | A definir | Equipe de teste |
+|TU06 | CREA | Método para validação do CREA | A definir | Equipe de teste | 
+|TU07 | Idade | Método para validação de idade | A definir | Equipe de teste |
+|TU08 | Sexo | Método para receber escolha de sexo | A definir | Equipe de teste | 
+|TU09 | Reservista | Método para cruzar idade e sexo e validar carteira de reservista | Equipe de teste |
 |-|-|-|-|-|
 
 #### 3.3 Abordagem dos testes

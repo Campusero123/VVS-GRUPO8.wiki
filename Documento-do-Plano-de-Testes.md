@@ -101,7 +101,25 @@ Para as funcionalidades testadas deverá ser elaborado o relatório de resultado
 
 | ID. Teste | Entrada | Saída|
 |-----------|-----------|------|
-|-|-|-|
+|TF01 | CNPJ Inválido | Desvio para fluxo de exceção 9.1 |
+|TF01 | Nome da Empresa Inválido | Desvio para fluxo de exceção 9.1|
+|TF01 | CNPJ válido  | Exibição da lista de processos seletivos |
+|TF01 | Nome da Empresa válido | Exibição da lista de processos seletivos |
+|TF02 | Nome da Empresa inválido | Exibição da Mensagem 020 | 
+|TF02 | Nome da Empresa válido e vagas disponíveis | Lista de processos |
+|TF02 | Inscrição no processo e não logado | Redirecionamento para página de logon |
+|TF02 | Inscrição no processo e logado | Atualização da situação para "ATIVA" |
+|TF02 | Consulta Inscrição inválida | Desvio para o fluxo alternativo 9.1 |
+|TF02 | Consulta Inscrição válida | Exibição dos dados da inscrição |
+|TF03 | Nome da empresa inválido | Exibição de mensagem de erro |
+|TF03 | Confirmação de agendamento | Atualização da situação para "ATIVA"|
+|TF04 | CPF Inválido | Exibição da mensagem 025|
+|TF04 | CPF Válido | Exibição dos dados do candidato (Nome, horário da entrevista) |
+|TF04 | Atribuição de notas da entrevista | Atualização da situação para "EFETUADA" e exibição da mensagem 013|
+|TF04 | Não Atribuição de notas da entrevista | Exibição de mensagem sobre falta de dados | 
+|TF05 | Candidato aprovado e quantidade de aprovados menor que quantidade de vagas | Atualização da situação para "APROVADA_CONVOCADA" |
+|TF05 | Candidato aprovado e quantidade de aprovados maior que a quantidade de vagas | Atualização da situação para "APROVADA" |
+|TF05 | Candidato não aprovado | Exibição de mensagem de não aprovação do candidato|
 
 #### 2.7 Entregáveis dos testes 
 
@@ -112,7 +130,9 @@ Após a realização dos testes deverá ser elaborado um relatório através de 
 Pode haver a suspensão na execução dos testes quando:
 - Casos de testes não realizam a cobertura prevista no planejamento.
 - Requisitos de sucesso dos testes foram modificados.
+
 Os critérios para o recomeço da execução dos testes são: 
+
 - Melhorar os casos de teste para cobrir mais linhas de código 
 - Adequar os casos de teste para atender as modificações nos requisitos
 

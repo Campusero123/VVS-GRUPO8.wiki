@@ -44,8 +44,6 @@
    - 5.9 Ambiente de Testes, recursos humanos, treinamentos necessários
 - 6 Aprovação do Plano de Teste
 - 7 Referências
-- 8 Termos e Abreviações
-
 --- 
 
 
@@ -250,7 +248,23 @@ Os riscos durante a execução dos testes podem ser consultados [clicando neste 
 
 |ID. Teste|Item para teste | Descrição do Teste | Data do Teste | Responsabilidade| 
 |---------|---------------|---------------------|-------------|--------------------|
-|-|-|-|-|-|
+|TA01 | paginaInicio.html | Teste para validar a página inicial do sistema | a definir | usuário final |
+|TA02 | publicarVagas.html | Teste para validar página de publicação de vagas | a definir | usuário final |
+|TA03 | realizarInscricao.html | Teste para validar página de inscrição em um processo seletivo | a definir | usuário final |
+|TA04 | recuperaSenha.html | Teste para validar a recuperação de senha de um usuário do sistema | a definir | usuário final |
+|TA05 | ReportarResultado.html | Teste para validar a página de envio de resultado aos interessados | a definir | usuário final |
+|TA06 | manterUsuario.html | Teste para validar a página de atualização de informações dos usuários | a definir | usuário final |
+|TA07| agendarEntrevista.html | Teste para validar página de agendamento de entrevistas | a definir | usuário final |
+|TA08 | avaliarCandidatos.html | Teste para validar página de avaliação de candidatos pelo analista de RH | a definir | usuário final |
+|TA09 | confirmarAgendamentoEntrevista.html | Teste para validar para de confirmação de agendamento de entrevistas com candidatos | a definir | usuário final |
+|TA10| consultarEndereco.html | Teste para validação de página que realiza consulta de endereços de um candidato | a definir | usuário final |
+|TA11| consultarInscricao.html | Teste para validação da página de consulta de inscrição em processo seletivo | a definir | usuário final |
+| TA12 | consultarProcessoSeletivo.html | Teste para validação de página de consulta de processos seletivos | a definir| usuário final |
+|TA13 | consultarVagas.html | Teste para validação de página de consulta de vagas abertas em processos seletivos | a definir | usuário final |
+|TA14| entrevistarCandidato.html | Teste para validação de página de entrevistas a candidatos | a definir | usuário final | 
+|TA15 | enviarEmail.html | Teste para validação de página de envio de e-mail de resultados de processos | a definir | usuário final |
+|TA16 | login.html | Teste para validação de página de autenticação de usuários no sistema | a definir | usuário final |
+|TA17 | manterUsuario.html | Teste para validação de página que realiza a atualização de dados de usuários | a definir | usuário final | 
 
 ####  5.3 Abordagem dos testes
 
@@ -262,15 +276,11 @@ Os testes serão realizados no ambiente real de uso do usuário final.
 
 ####  5.5 Teste com sucesso, critério de falha
 
-| ID. Teste | Sucesso | Falha |
-|---| ----------|------|
-|-|-|-| 
+O resultado dos testes serão adicionados ao relatório de resultado dos testes definido no item 5.7.
 
 ####  5.6 Entradas do teste, critério de saída
 
-| ID. Teste | Entrada | Saída|
-|-----------|-----------|------|
-|-|-|-|
+O resultado dos testes serão adicionados ao relatório de resultado dos testes definido no item 5.7.
 
 ####  5.7 Entregáveis dos testes 
 
@@ -296,4 +306,5 @@ A aprovação do Documento do Plano de Testes foi realizada por:
 | Dumon Magalhães | 20/07/2016| Aprovo. |
 
 ### 7 Referências
-### 8 Termos e Abreviações
+
+As referências para a elaboração do Documento do Plano de Testes pode ser encontrada no repositório do projeto, [clicando aqui](https://github.com/Campusero123/VVS-GRUPO8/).

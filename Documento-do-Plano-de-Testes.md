@@ -156,7 +156,8 @@ Os riscos durante a execução dos testes podem ser consultados [clicando neste 
 |TU06 | CREA | Método para validação do CREA | A definir | Equipe de teste | 
 |TU07 | Idade | Método para validação de idade | A definir | Equipe de teste |
 |TU08 | Sexo | Método para receber escolha de sexo | A definir | Equipe de teste | 
-|TU09 | Reservista | Método para cruzar idade e sexo e validar carteira de reservista | Equipe de teste |
+|TU09 | Reservista | Método para cruzar idade e sexo e validar carteira de reservista | A definir | Equipe de teste |
+|TU10 | Experiência | Método para receber experiência e definir salário | A definir | Equipe de teste |
 |-|-|-|-|-|
 
 #### 3.3 Abordagem dos testes

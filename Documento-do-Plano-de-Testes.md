@@ -147,6 +147,7 @@ Os riscos durante a execução dos testes podem ser consultados [clicando neste 
 #### 3.2 Itens que serão testados e não testados
 
 |ID. Teste|Item para teste | Descrição do Teste | Data do Teste | Responsabilidade| 
+|---------|----------------|--------------------|---------------|-----------------|
 |TU01 | CPF | Método para validação de CPF | A definir | Equipe de teste |
 |TU02 | CNH | Método para validação de CNH | A definir | Equipe de teste |
 |TU03 | Passaporte | Método para validação de passaporte | A definir | Equipe de teste |
